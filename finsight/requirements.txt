@@ -1,0 +1,16 @@
+langchain
+langchain-ollama
+langchain-community
+langchain-core
+langgraph
+chromadb
+sentence-transformers
+streamlit
+plotly
+pandas
+numpy
+requests
+beautifulsoup4
+yfinance
+python-dotenv
+tiktoken
